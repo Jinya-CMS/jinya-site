@@ -26,7 +26,7 @@
 		"nodemailer": "10.6.7",
 		"prettier-plugin-svelte": "4.2.0",
 		"sharp": "0.35.6",
-		"svelte": "5.61.0",
+		"svelte": "5.61.1",
 		"svgo": "4.1.0",
 		"vite": "8.4.3",
 		"vite-plugin-image-optimizer": "2.0.3"
