@@ -12,3 +12,8 @@ pnpm-lock.yaml
 package-lock.json
 yarn.lock
 .gitlab-ci.yml
+
+# Playwright artifacts
+/playwright-report
+/test-results
+/.playwright-results

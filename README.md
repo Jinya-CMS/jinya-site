@@ -39,3 +39,14 @@ You can preview the production build with `npm run preview`.
 
 > To deploy your app, you may need to install an [adapter](https://kit.svelte.dev/docs/adapters) for your target
 > environment.
+
+## End-to-end tests
+
+Install the Playwright Chromium browser once with `bunx playwright install chromium`, then run the test suite with:
+
+```bash
+bun run test:e2e
+```
+
+The Playwright configuration starts the development server and checks page routes, navigation, icons, form validation, and
+responsive layouts across phone, tablet, and desktop viewport sizes.

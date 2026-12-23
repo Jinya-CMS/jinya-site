@@ -3,9 +3,9 @@
 	import Github from '../Github.svg?component';
 	import { resolve } from '$app/paths';
 
-	export let inverse = false;
-	let navToggled = false;
-	let mobileTitle;
+	let { inverse = false } = $props();
+	let navToggled = $state(false);
+	let mobileTitle = $state('');
 	titleStore.subscribe((value) => (mobileTitle = value));
 
 	function toggleNavigation() {
@@ -28,7 +28,13 @@
 		<a class="jinya-nav__link" class:jinya-nav__link--inverse={inverse} href={resolve('/jinya-fonts')}>Jinya Fonts</a>
 		<a class="jinya-nav__link" class:jinya-nav__link--inverse={inverse} href="https://plan.jinya.de" target="_blank"> Jinya Plan </a>
 		<a class="jinya-nav__link" class:jinya-nav__link--inverse={inverse} href={resolve('/contact')}>Contact</a>
-		<a class="jinya-nav__link" class:jinya-nav__link--inverse={inverse} href="https://github.com/Jinya-CMS" target="_blank">
+		<a
+			aria-label="Jinya on GitHub"
+			class="jinya-nav__link"
+			class:jinya-nav__link--inverse={inverse}
+			href="https://github.com/Jinya-CMS"
+			target="_blank"
+		>
 			<Github />
 		</a>
 	</div>
@@ -37,17 +43,23 @@
 	<span class="jinya-nav__brand jinya-nav__brand--inverse">
 		{mobileTitle}
 	</span>
-	<button aria-label="Toogle navigation" class="jinya-hamburger" on:click={toggleNavigation}></button>
+	<button
+		aria-controls="mobile-navigation"
+		aria-expanded={navToggled}
+		aria-label="Toggle navigation"
+		class="jinya-hamburger"
+		onclick={toggleNavigation}
+	></button>
 </div>
-<nav class="jinya-nav--mobile" class:jinya-nav--mobile-open={navToggled}>
-	<a class="jinya-nav__link jinya-nav__link--inverse" href={resolve('/')} on:click={hideNav}>Startpage</a>
-	<a class="jinya-nav__link jinya-nav__link--inverse" href={resolve('/about')} on:click={hideNav}>About</a>
-	<a class="jinya-nav__link jinya-nav__link--inverse" href={resolve('/stories')} on:click={hideNav}>Stories</a>
-	<a class="jinya-nav__link jinya-nav__link--inverse" href={resolve('/jinya-cms')} on:click={hideNav}>Jinya CMS</a>
-	<a class="jinya-nav__link jinya-nav__link--inverse" href={resolve('/jinya-fonts')} on:click={hideNav}>Jinya Fonts</a>
+<nav id="mobile-navigation" aria-label="Mobile navigation" class="jinya-nav--mobile" class:jinya-nav--mobile-open={navToggled}>
+	<a class="jinya-nav__link jinya-nav__link--inverse" href={resolve('/')} onclick={hideNav}>Startpage</a>
+	<a class="jinya-nav__link jinya-nav__link--inverse" href={resolve('/about')} onclick={hideNav}>About</a>
+	<a class="jinya-nav__link jinya-nav__link--inverse" href={resolve('/stories')} onclick={hideNav}>Stories</a>
+	<a class="jinya-nav__link jinya-nav__link--inverse" href={resolve('/jinya-cms')} onclick={hideNav}>Jinya CMS</a>
+	<a class="jinya-nav__link jinya-nav__link--inverse" href={resolve('/jinya-fonts')} onclick={hideNav}>Jinya Fonts</a>
 	<a class="jinya-nav__link jinya-nav__link--inverse" href="https://plan.jinya.de" target="_blank"> Jinya Plan </a>
-	<a class="jinya-nav__link jinya-nav__link--inverse" href={resolve('/contact')} on:click={hideNav}>Contact</a>
-	<a class="jinya-nav__link jinya-nav__link--inverse" href="https://github.com/Jinya-CMS" on:click={hideNav} target="_blank">Github </a>
+	<a class="jinya-nav__link jinya-nav__link--inverse" href={resolve('/contact')} onclick={hideNav}>Contact</a>
+	<a class="jinya-nav__link jinya-nav__link--inverse" href="https://github.com/Jinya-CMS" onclick={hideNav} target="_blank">Github </a>
 </nav>
 
 <style>

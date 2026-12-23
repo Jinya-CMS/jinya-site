@@ -1,5 +1,6 @@
 stages:
   - build
+  - test
   - docker
   - deploy
 
@@ -19,6 +20,14 @@ test:
   artifacts:
     paths:
       - build
+
+e2e-tests:
+  image: $CI_DEPENDENCY_PROXY_GROUP_IMAGE_PREFIX/oven/bun:latest
+  stage: test
+  script:
+    - bun install
+    - bunx playwright install --with-deps chromium
+    - bun run test:e2e
 
 docker-build:
   stage: docker
