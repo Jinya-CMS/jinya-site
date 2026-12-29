@@ -12,9 +12,9 @@
 	},
 	"devDependencies": {
 		"@eslint/js": "10.0.1",
-        "@fontsource/albert-sans": "6.0.0",
-        "@fontsource/oxygen-mono": "6.0.0",
-        "@fontsource/urbanist": "6.0.0",
+		"@fontsource/albert-sans": "6.0.0",
+		"@fontsource/oxygen-mono": "6.0.0",
+		"@fontsource/urbanist": "6.0.0",
 		"@playwright/test": "^1.66.1",
 		"@poppanator/sveltekit-svg": "7.0.1",
 		"@sveltejs/kit": "3.7.0",
