@@ -8,7 +8,7 @@
         "@eslint/js": "10.0.1",
         "@fontsource/albert-sans": "5.3.1",
         "@fontsource/oxygen-mono": "5.3.1",
-        "@fontsource/urbanist": "5.3.1",
+        "@fontsource/urbanist": "6.0.0",
         "@playwright/test": "^1.66.1",
         "@poppanator/sveltekit-svg": "7.0.1",
         "@sveltejs/adapter-bun": "1.0.4",
@@ -56,7 +56,7 @@
 
     "@fontsource/oxygen-mono": ["@fontsource/oxygen-mono@5.3.1", "", {}, "sha512-96V6Ga8n+53XK//Mn2wBJtFZte/cnWQ1W8n/Sh/TWZt4yc40feLwplIsdG3vM0swwRJfdwfoMy9o24MpWMDORg=="],
 
-    "@fontsource/urbanist": ["@fontsource/urbanist@5.3.1", "", {}, "sha512-ioaS2BfGzkM2x+La4ndn0PFRNEZ661bYyA+ekAeg1Nz+4AF87mRImxSKHljqsAle8dIhAqMA0G1z+ABGUEB56g=="],
+    "@fontsource/urbanist": ["@fontsource/urbanist@6.0.0", "", {}, "sha512-8eTMaQQGwsu61iiyJVYsM2RUKhqsOmieqoLdc7C8f1knOhPwz3qakbKUX3Gz4b5HmmP9dOkdtWDkQxgvww8Ebw=="],
 
     "@humanfs/core": ["@humanfs/core@0.19.2", "", { "dependencies": { "@humanfs/types": "^0.15.0" } }, "sha512-UhXNm+CFMWcbChXywFwkmhqjs3PRCmcSa/hfBgLIb7oQ5HNb1wS0icWsGtSAUNgefHeI+eBrA8I1fxmbHsGdvA=="],
 
