@@ -6,7 +6,7 @@
       "name": "jinya-site",
       "devDependencies": {
         "@eslint/js": "10.0.1",
-        "@fontsource/albert-sans": "5.3.1",
+        "@fontsource/albert-sans": "6.0.0",
         "@fontsource/oxygen-mono": "5.3.1",
         "@fontsource/urbanist": "5.3.1",
         "@playwright/test": "^1.66.1",
@@ -52,7 +52,7 @@
 
     "@eslint/plugin-kit": ["@eslint/plugin-kit@0.7.3", "", { "dependencies": { "@eslint/core": "^1.2.1", "levn": "^0.4.1" } }, "sha512-IkO+/KEUvwbVpiURZg+P7zF74z5Jxe0UgJxVni+RtoHQ6IZieXaO02kmadomap/q+l6bc/jdPGGqTjhuZnuz1Q=="],
 
-    "@fontsource/albert-sans": ["@fontsource/albert-sans@5.3.1", "", {}, "sha512-BZxJelv2NLwsuRp5eqRKlwXzS59E9xQjEeqf/RvIgNV0fhFDEwOBfwzn63pGMKx/Xkj+S3XjOUIbt81/uffWeQ=="],
+    "@fontsource/albert-sans": ["@fontsource/albert-sans@6.0.0", "", {}, "sha512-PJhnX2GrPY+KCe9k5CKrnvodneKEtsIcpiLej/jyCxmdX9zQ+jsVpzB+KlnnAqejfmF1ne1ieyQFXeWiJGH7Cw=="],
 
     "@fontsource/oxygen-mono": ["@fontsource/oxygen-mono@5.3.1", "", {}, "sha512-96V6Ga8n+53XK//Mn2wBJtFZte/cnWQ1W8n/Sh/TWZt4yc40feLwplIsdG3vM0swwRJfdwfoMy9o24MpWMDORg=="],
 

@@ -12,7 +12,7 @@
 	},
 	"devDependencies": {
 		"@eslint/js": "10.0.1",
-		"@fontsource/albert-sans": "5.3.1",
+		"@fontsource/albert-sans": "6.0.0",
 		"@fontsource/oxygen-mono": "5.3.1",
 		"@fontsource/urbanist": "5.3.1",
 		"@playwright/test": "^1.66.1",
