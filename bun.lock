@@ -7,7 +7,7 @@
       "devDependencies": {
         "@eslint/js": "10.0.1",
         "@fontsource/albert-sans": "6.0.0",
-        "@fontsource/oxygen-mono": "5.3.1",
+        "@fontsource/oxygen-mono": "6.0.0",
         "@fontsource/urbanist": "6.0.0",
         "@playwright/test": "^1.66.1",
         "@poppanator/sveltekit-svg": "7.0.1",
@@ -54,7 +54,7 @@
 
     "@fontsource/albert-sans": ["@fontsource/albert-sans@6.0.0", "", {}, "sha512-PJhnX2GrPY+KCe9k5CKrnvodneKEtsIcpiLej/jyCxmdX9zQ+jsVpzB+KlnnAqejfmF1ne1ieyQFXeWiJGH7Cw=="],
 
-    "@fontsource/oxygen-mono": ["@fontsource/oxygen-mono@5.3.1", "", {}, "sha512-96V6Ga8n+53XK//Mn2wBJtFZte/cnWQ1W8n/Sh/TWZt4yc40feLwplIsdG3vM0swwRJfdwfoMy9o24MpWMDORg=="],
+    "@fontsource/oxygen-mono": ["@fontsource/oxygen-mono@6.0.0", "", {}, "sha512-k+k5ToHGEJPjP862xHGmdWmIvuUBAEbLBicj/F3HKhO2P3c++yVaiPx16fSQJxaGzO95Fnurotct8iXM3f9XTw=="],
 
     "@fontsource/urbanist": ["@fontsource/urbanist@6.0.0", "", {}, "sha512-8eTMaQQGwsu61iiyJVYsM2RUKhqsOmieqoLdc7C8f1knOhPwz3qakbKUX3Gz4b5HmmP9dOkdtWDkQxgvww8Ebw=="],
 
